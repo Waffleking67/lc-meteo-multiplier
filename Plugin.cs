@@ -83,6 +83,24 @@ namespace MeteoMultiplier
                 0.6f,
                 "Eclipsed")
             );
+            Multipliers.Add(LevelWeatherType.Hallowed, Config.Bind(
+                "Multipliers",
+                "Hallowed",
+                .55f,
+                "Hallowed")
+            );
+            Multipliers.Add(LevelWeatherType.Forsaken, Config.Bind(
+                "Multipliers",
+                "Forsaken",
+                .7f,
+                "Forsaken")
+            );
+            Multipliers.Add(LevelWeatherType.Hurricane, Config.Bind(
+                "Multipliers",
+                "Hurricane",
+                0.55f,
+                "Hurricane")
+            );
         }
         private void SetSpawnMultipliers()
         {
@@ -128,7 +146,24 @@ namespace MeteoMultiplier
                 1.5f,
                 "Eclipsed")
             );
+            SpawnMultipliers.Add(LevelWeatherType.Hallowed, Config.Bind(
+                "Spawn Multipliers",
+                "Hallowed",
+                1.4f,
+                "Hallowed")
+            );
+            SpawnMultipliers.Add(LevelWeatherType.Forsaken, Config.Bind(
+                "Spawn Multipliers",
+                "Forsaken",
+                1.7f,
+                "Forsaken")
+            );
+            SpawnMultipliers.Add(LevelWeatherType.Hurricane, Config.Bind(
+                "Spawn Multipliers",
+                "Hurricane",
+                1.7f,
+                "Hurricane")
+            );
         }
-
     }
 }
